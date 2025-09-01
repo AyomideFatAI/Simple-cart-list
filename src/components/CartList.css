@@ -1,0 +1,100 @@
+.cartList{
+    background-color: var(--rose-50);
+    border-radius: 8px;
+    padding: 2rem 1rem;
+    align-items: center;
+    justify-content: center;
+}
+h3{
+    padding: 0;
+    color: var(--red);
+}
+.emptyCart{
+    width: 60%;
+    margin: 0 auto;
+    font-size: 12px;
+    color: var(--rose-900);
+}
+li{
+    list-style: none;
+}
+.cartItem{
+    margin: 1rem 0;
+}
+.cartItem > div > p{
+    color: var(--rose-900);
+    font-size: 14px;
+    font-weight: 550;
+}
+
+li>div{
+    display: flex;
+    flex-direction: column;
+}
+.cartInfo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    color: var(--rose-500);
+    font-size: 12px;
+}
+.cartInfo > div{
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+.closeButton{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 1px solid var(--rose-500);
+    padding: 2px;
+    cursor: pointer;
+    opacity: 0.6;
+}
+.closeButton:hover{
+    opacity: 1;
+}
+.itemQuantity{
+    color: var(--red);
+}
+.totalPrice{
+    display: flex;
+    gap: 50%;
+    color: var(--rose-900);
+    font-size: 20px;
+    font-weight: 700;
+
+}
+.orderTotal{
+    color: var(--rose-500);
+    font-size: 14px;
+    font-weight: 400;
+}
+.carbon{
+    width: 100%;
+    margin: 10px auto;
+    background-color: var(--rose-100);
+    display: flex;
+    flex-direction: row;
+    gap: 5%;
+    padding: 10px 5px;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;    
+}
+
+.carbon > div {
+    width: 95%;
+    display: flex;
+    font-size: 13px;
+    align-items: center;   
+    margin: 0 auto;
+    
+}
+.carbonNeutral {
+  font-weight: 600;
+  color: var(--rose-900); 
+  padding: 0 3px;
+}

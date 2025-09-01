@@ -1,0 +1,111 @@
+.productCard {
+  position: relative;
+  /* width: 20%; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+.productImage:hover {
+  border: 2px solid var(--red);
+}
+
+.productImage {
+  width: 200px;
+  height: 200px;
+  z-index: 1;
+  border-radius: 8px;
+}
+.mobileImage {
+  display: none;
+}
+.add-to-cart-btn {
+  border-radius: 25px;
+  display: flex;
+  flex-direction: row;
+  padding: 8px 20px;
+  border: 1px solid var(--rose-500);
+  z-index: 9;
+  background-color: white;
+  cursor: pointer;
+  margin-top: -1rem;
+  color: var(--rose-900);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+.add-to-cart-btn:hover{
+  border: 1px solid var(--red);
+}
+
+button > div {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.8rem;
+  color: var(--rose-50);
+  display: none;
+}
+.productDetail {
+  margin-top: 8%;
+  width: 100%;
+  padding-left: 3%;
+  justify-content: center;
+}
+.category,
+.name,
+.price {
+  font-family: "Poppins", sans-serif;
+  color: var(--rose-900);
+  font-weight: 500;
+  padding-bottom: 2px;
+}
+.category {
+  font-size: 0.75rem;
+  color: var(--rose-400);
+}
+
+.name {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--rose-900);
+  margin: 0.25rem 0;
+}
+
+.price {
+  font-size: 1rem;
+  color: var(--red);
+  font-weight: 600;
+}
+.clickedButton {
+  background-color: var(--red);
+  color: var(--rose-50);
+  border-radius: 25px;
+  display: flex;
+  gap: 50%;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 8px 24px;
+  border: 1px solid var(--rose-500);
+  z-index: 9;
+  cursor: pointer;
+  margin-top: -1rem;
+  
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+.hidden {
+  display: none;
+}
+.showQuantity {
+  display: flex;
+}
+
+.minus, .plus {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--rose-50);
+  border-radius: 50%;
+  overflow: hidden;
+}

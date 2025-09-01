@@ -1,0 +1,10 @@
+.btn{
+    color: var(--rose-50);
+    background: var(--red);
+    padding: 0.5rem 0.75rem;
+    border: none;
+    border-radius: 25px;
+    width: 95%;
+    cursor: pointer;
+    margin: 0.5rem auto;
+}
